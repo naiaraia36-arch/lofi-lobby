@@ -10,6 +10,16 @@ Live: **[lofi-lobby.yudiganeko.workers.dev](https://lofi-lobby.yudiganeko.worker
 
 <p align="center"><sub>A simplified view. Every component, with the decision behind it: <a href="#architecture">Architecture</a>.</sub></p>
 
+
+## Winter tavern · Contribution by Naiara Souza Santos
+
+I developed a winter tavern interior for Yudi Ganeko's Lofi Lobby. It adds a place to sit and take a break, with a bartender and a coffee counter. In the contribution branch, approach the house on the right and press **E** to enter.
+
+[![Visual preview of the winter tavern in pixel art](https://github.com/user-attachments/assets/50f9ec67-c88b-4274-a514-1946a2d8915b)](https://github.com/YudiG12/lofi-lobby/issues/68)
+
+[View my pull request](https://github.com/YudiG12/lofi-lobby/pull/71) · [Explore the contribution branch](https://github.com/naiaraia36-arch/lofi-lobby/tree/taberna-natalina)
+
+
 ## Deploy your own
 
 Needs a Cloudflare account (the free plan is enough) and Node 20 or later.
